@@ -121,7 +121,7 @@ All configuration lives in `.env` at the project root.
 | Variable             | Description                 | Default                         |
 | -------------------- | --------------------------- | ------------------------------- |
 | `MEDIA_STORAGE_PATH` | Local directory for uploads | `./uploads`                     |
-| `MEDIA_BASE_URL`     | Public URL for media files  | `http://localhost:4000/uploads` |
+| `MEDIA_BASE_URL`     | Public URL for media files  | `/uploads`                      |
 
 ### Logging
 

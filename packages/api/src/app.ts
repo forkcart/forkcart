@@ -257,7 +257,7 @@ export async function createApp(db: Database) {
 
   // Media storage config
   const storagePath = resolve(process.env['MEDIA_STORAGE_PATH'] ?? './uploads');
-  const baseUrl = process.env['MEDIA_BASE_URL'] ?? 'http://localhost:4000/uploads';
+  const baseUrl = process.env['MEDIA_BASE_URL'] ?? '/uploads';
 
   // Ensure uploads directory exists
   if (!existsSync(storagePath)) {

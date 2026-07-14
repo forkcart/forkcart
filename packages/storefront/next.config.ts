@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
           destination: `http://127.0.0.1:${apiPort}/api/:path*`,
         },
         {
+          source: '/uploads/:path*',
+          destination: `http://127.0.0.1:${apiPort}/uploads/:path*`,
+        },
+        {
           source: '/admin',
           destination: `http://127.0.0.1:${adminPort}/admin`,
         },
